@@ -1,0 +1,33 @@
+name: shared CI
+
+on:
+  push:
+    branches: [main, live]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.repository }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: [self-hosted, macOS, ARM64]
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add Flutter to PATH
+        run: |
+          test -x "$HOME/develop/flutter/bin/flutter" || { echo "::error::Flutter not found at $HOME/develop/flutter"; exit 1; }
+          echo "$HOME/develop/flutter/bin" >> "$GITHUB_PATH"
+      - name: Flutter analyze and test
+        run: |
+          flutter pub get
+          flutter test
+      - name: Python observability tests
+        run: python3 -m unittest test/test_observability.py
+      - name: Cleanup
+        if: always()
+        uses: InforttsOrg/ci-actions/cleanup@main
