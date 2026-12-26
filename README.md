@@ -1,5 +1,13 @@
 # Infortts Shared Core Architecture & System Guide (`infortts_shared`)
 
+<!-- github-badges:start -->
+[![Stars](https://img.shields.io/github/stars/InforttsOrg/shared?style=flat-square&logo=github)](https://github.com/InforttsOrg/shared/stargazers) [![Forks](https://img.shields.io/github/forks/InforttsOrg/shared?style=flat-square&logo=github)](https://github.com/InforttsOrg/shared/network/members) [![Watchers](https://img.shields.io/github/watchers/InforttsOrg/shared?style=flat-square&logo=github)](https://github.com/InforttsOrg/shared/watchers) [![Issues](https://img.shields.io/github/issues/InforttsOrg/shared?style=flat-square)](https://github.com/InforttsOrg/shared/issues) [![Pull Requests](https://img.shields.io/github/issues-pr/InforttsOrg/shared?style=flat-square)](https://github.com/InforttsOrg/shared/pulls) [![Contributors](https://img.shields.io/github/contributors/InforttsOrg/shared?style=flat-square)](https://github.com/InforttsOrg/shared/graphs/contributors)
+
+[![Last Commit](https://img.shields.io/github/last-commit/InforttsOrg/shared?style=flat-square)](https://github.com/InforttsOrg/shared/commits) [![Commit Activity](https://img.shields.io/github/commit-activity/m/InforttsOrg/shared?style=flat-square)](https://github.com/InforttsOrg/shared/pulse) [![Top Language](https://img.shields.io/github/languages/top/InforttsOrg/shared?style=flat-square)](https://github.com/InforttsOrg/shared) [![Repo Size](https://img.shields.io/github/repo-size/InforttsOrg/shared?style=flat-square)](https://github.com/InforttsOrg/shared) [![License](https://img.shields.io/github/license/InforttsOrg/shared?style=flat-square)](https://github.com/InforttsOrg/shared) [![Release](https://img.shields.io/github/v/release/InforttsOrg/shared?include_prereleases&style=flat-square)](https://github.com/InforttsOrg/shared/releases) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](https://github.com/InforttsOrg/shared/pulls)
+
+[![CI: Ci](https://github.com/InforttsOrg/shared/actions/workflows/ci.yml/badge.svg)](https://github.com/InforttsOrg/shared/actions/workflows/ci.yml) [![CI: Ota Auto Publish](https://github.com/InforttsOrg/shared/actions/workflows/ota_auto_publish.yml/badge.svg)](https://github.com/InforttsOrg/shared/actions/workflows/ota_auto_publish.yml)
+<!-- github-badges:end -->
+
 This repository defines the standardized architectural patterns, shared packages, and operational requirements mandatory across **all Infortts applications** (e.g. Meeseeks, Mitochondria, etc.).
 
 ---
@@ -93,3 +101,27 @@ Enables AI services and client applications to speak directly to the underlying 
    ```
 4. Configure system overlays with non-focus-stealing WindowManager flags in native Android code (`SOFT_INPUT_STATE_UNCHANGED` + `FLAG_NOT_FOCUSABLE`).
 5. Route production backend calls to `https://<your_app>.infortts.site`.
+
+<!-- github-insights:start -->
+
+---
+
+## Star History
+
+<a href="https://star-history.com/#InforttsOrg/shared&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=InforttsOrg/shared&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=InforttsOrg/shared&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=InforttsOrg/shared&type=Date" />
+  </picture>
+</a>
+
+## Contributors & Activity
+
+<a href="https://github.com/InforttsOrg/shared/graphs/contributors">
+  <img alt="Contributors" src="https://contrib.rocks/image?repo=InforttsOrg/shared" />
+</a>
+
+- [Pulse & Summary](https://github.com/InforttsOrg/shared/pulse) · [Commit Activity](https://github.com/InforttsOrg/shared/graphs/commit-activity) · [Contributors Graph](https://github.com/InforttsOrg/shared/graphs/contributors) · [Network Graph](https://github.com/InforttsOrg/shared/network) · [Issues](https://github.com/InforttsOrg/shared/issues) · [Pull Requests](https://github.com/InforttsOrg/shared/pulls)
+
+<!-- github-insights:end -->
